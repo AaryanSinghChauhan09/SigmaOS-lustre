@@ -3,7 +3,7 @@ name = "SigmaOS-lustre"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS lustre component - filesystem"
+description = "SigmaOS lustre component - backend dispatch"
 
 [lib]
 name = "lustre"
