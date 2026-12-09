@@ -1,5 +1,9 @@
 //! lustre — backend-dispatch library.
+//!
+//! Plus a Lustre model: LNet networks/NIDs, MGS/MDT/OST targets,
+//! mount-option parsing, fs validation (MDT gaps, NID checks).
 #![forbid(unsafe_code)]
+pub mod lustre;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
