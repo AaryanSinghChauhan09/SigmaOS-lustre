@@ -1,6 +1,6 @@
 ---
 name: sigmaos-lustre-maintenance
-description: Maintain SigmaOS-lustre (system): Lustre
+description: "Maintain SigmaOS-lustre (system): Lustre"
 ---
 
 # SigmaOS-lustre Maintenance & Parity Skill
