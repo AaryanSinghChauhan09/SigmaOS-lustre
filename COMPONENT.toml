@@ -7,7 +7,7 @@ description = "Lustre filesystem model — LNet networks, MGS/MDT/OST targets, m
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-lustre"]
 depends_on = []
 
 [maturity]
