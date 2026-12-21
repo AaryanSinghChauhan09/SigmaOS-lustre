@@ -3,7 +3,7 @@ name = "SigmaOS-lustre"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Lustre"
+description = "Lustre filesystem model — LNet networks, MGS/MDT/OST targets, mount options"
 upstream = []
 
 [contract]
