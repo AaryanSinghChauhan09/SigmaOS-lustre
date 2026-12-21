@@ -1,6 +1,6 @@
 # SigmaOS-lustre
 
-- **Description:** Lustre
+- **Description:** Lustre filesystem model — LNet networks, MGS/MDT/OST targets, mount options
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~551 non-empty LOC
 - **Tests:** `tests/` present
