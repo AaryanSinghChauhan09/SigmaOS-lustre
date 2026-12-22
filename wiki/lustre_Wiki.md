@@ -4,7 +4,7 @@ Lustre
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-lustre`
 - **Maturity:** Implemented
 - **Language:** rust
 
