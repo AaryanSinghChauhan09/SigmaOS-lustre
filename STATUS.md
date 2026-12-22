@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Lustre
+- **Description:** Lustre filesystem model — LNet networks, MGS/MDT/OST targets, mount options
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-lustre` · Version `0.1.0` · Kind `filesystem` · Category `Filesystem`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
